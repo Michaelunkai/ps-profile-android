@@ -1,0 +1,15 @@
+﻿{
+    "function":  "android",
+    "command":  "android",
+    "source_profile":  "C:\\Users\\micha\\Documents\\WindowsPowerShell\\Microsoft.PowerShell_profile.ps1",
+    "source_start_line":  14150,
+    "source_end_line":  14186,
+    "source_line_count":  37,
+    "top_rank":  97,
+    "top_rank_line_count":  37,
+    "top_rank_start_line":  14150,
+    "top_rank_end_line":  14186,
+    "extracted_at":  "2026-04-28T03:12:30.8315447+03:00",
+    "repo":  "https://github.com/Michaelunkai/ps-profile-android",
+    "script":  "F:\\study\\Learning\\01\\01\\Shells\\powershell\\profile-functions\\shells\\powershell\\profile-helpers\\Android\\Invoke-android.ps1"
+}
